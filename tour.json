@@ -1,0 +1,2012 @@
+{
+  "version": 1,
+  "repoName": "ClusterEmeraldHills4b",
+  "title": "360 Cluster Emerald Hills 4b",
+  "defaultSceneId": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164",
+  "audio": {
+    "mp3": "media/audio_46A3A700_63C9_3178_41A2_01B445C1E370.mp3",
+    "ogg": "media/audio_46A3A700_63C9_3178_41A2_01B445C1E370.ogg"
+  },
+  "groups": [
+    {
+      "label": "Exterior",
+      "items": [
+        {
+          "label": "Tipe L6 Exterior",
+          "sceneId": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164"
+        },
+        {
+          "label": "Tipe L7 Exterior",
+          "sceneId": "panorama_39F841FA_2631_BC42_41C2_558E612E8701"
+        }
+      ]
+    },
+    {
+      "label": "Tipe L6 - Lantai 1",
+      "items": [
+        {
+          "label": "Living",
+          "sceneId": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98"
+        },
+        {
+          "label": "Dining",
+          "sceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1"
+        },
+        {
+          "label": "Bedroom",
+          "sceneId": "panorama_4DAA3F25_41C5_C528_4194_6149041C0C51"
+        },
+        {
+          "label": "Area Laundry",
+          "sceneId": "panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930"
+        },
+        {
+          "label": "Bathroom",
+          "sceneId": "panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C"
+        }
+      ]
+    },
+    {
+      "label": "Tipe L6 - Lantai 2",
+      "items": [
+        {
+          "label": "Ruang Tangga",
+          "sceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5"
+        },
+        {
+          "label": "Master Bedroom",
+          "sceneId": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888"
+        },
+        {
+          "label": "Bedroom 02",
+          "sceneId": "panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17"
+        },
+        {
+          "label": "Bedroom 03",
+          "sceneId": "panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9"
+        },
+        {
+          "label": "Bathroom 02",
+          "sceneId": "panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA"
+        },
+        {
+          "label": "Bathroom 01",
+          "sceneId": "panorama_4D095BA0_41C6_4D27_41C9_F75633653713"
+        }
+      ]
+    },
+    {
+      "label": "Tipe L7 - Lantai 1",
+      "items": [
+        {
+          "label": "Living",
+          "sceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F"
+        },
+        {
+          "label": "Dining",
+          "sceneId": "panorama_4D75EE40_41C6_C768_41CB_EAE93362731B"
+        },
+        {
+          "label": "Bedroom",
+          "sceneId": "panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433"
+        },
+        {
+          "label": "Bathroom",
+          "sceneId": "panorama_4D711322_41C6_5D2B_41B2_19EB3D767711"
+        },
+        {
+          "label": "Area Laundry",
+          "sceneId": "panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8"
+        }
+      ]
+    },
+    {
+      "label": "Tipe L7 - Lantai 2",
+      "items": [
+        {
+          "label": "Ruang Tangga",
+          "sceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF"
+        },
+        {
+          "label": "Master Bedroom",
+          "sceneId": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1"
+        },
+        {
+          "label": "Bedroom 02",
+          "sceneId": "panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A"
+        },
+        {
+          "label": "Bathroom",
+          "sceneId": "panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6"
+        },
+        {
+          "label": "Bedroom 03",
+          "sceneId": "panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6"
+        },
+        {
+          "label": "Bathroom 01",
+          "sceneId": "panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81"
+        }
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+      "label": "Denah L6 Atas",
+      "image": "media/map_14D23E69_07EC_FB79_4197_4BF22FCC91D7.png",
+      "width": 840,
+      "height": 600,
+      "pins": [
+        {
+          "sceneId": "panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17",
+          "label": "Bedroom 02",
+          "x": 542.47,
+          "y": 152.2,
+          "angle": 247
+        },
+        {
+          "sceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "label": "Ruang Tangga",
+          "x": 503.98,
+          "y": 220.47,
+          "angle": 125.62
+        },
+        {
+          "sceneId": "panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9",
+          "label": "Bedroom 03",
+          "x": 605.98,
+          "y": 151.52,
+          "angle": 59.71
+        },
+        {
+          "sceneId": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888",
+          "label": "Master Bedroom",
+          "x": 576.93,
+          "y": 313.01,
+          "angle": -73.72
+        },
+        {
+          "sceneId": "panorama_4D095BA0_41C6_4D27_41C9_F75633653713",
+          "label": "Bathroom 01",
+          "x": 635.71,
+          "y": 230.57,
+          "angle": 150.17
+        },
+        {
+          "sceneId": "panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA",
+          "label": "Bathroom 02",
+          "x": 636.39,
+          "y": 291.39,
+          "angle": 37.59
+        }
+      ]
+    },
+    {
+      "id": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+      "label": "Denah L7 Atas",
+      "image": "media/map_15DC176D_07ED_A978_4190_EF825E183BF5.png",
+      "width": 840,
+      "height": 600,
+      "pins": [
+        {
+          "sceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "label": "Ruang Tangga",
+          "x": 507,
+          "y": 220.5,
+          "angle": 123.21
+        },
+        {
+          "sceneId": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1",
+          "label": "Master Bedroom",
+          "x": 600,
+          "y": 298.5,
+          "angle": -38.77
+        },
+        {
+          "sceneId": "panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81",
+          "label": "Bathroom 01",
+          "x": 655,
+          "y": 221.5,
+          "angle": 119.29
+        },
+        {
+          "sceneId": "panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6",
+          "label": "Bathroom",
+          "x": 649.5,
+          "y": 330,
+          "angle": 68.89
+        },
+        {
+          "sceneId": "panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A",
+          "label": "Bedroom 02",
+          "x": 543,
+          "y": 148.5,
+          "angle": 221.91
+        },
+        {
+          "sceneId": "panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6",
+          "label": "Bedroom 03",
+          "x": 600,
+          "y": 169.5,
+          "angle": 157.53
+        }
+      ]
+    },
+    {
+      "id": "map_0F7C1A2C_01C3_880E_412F_403B60C72680",
+      "label": "MASTERPLAN EMERALD HILLS",
+      "image": "media/map_0F7C1A2C_01C3_880E_412F_403B60C72680.jpeg",
+      "width": 1171,
+      "height": 1048,
+      "pins": [
+        {
+          "sceneId": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164",
+          "label": "Tipe L6 Exterior",
+          "x": 548.1,
+          "y": 442.95,
+          "angle": 0.43
+        },
+        {
+          "sceneId": "panorama_39F841FA_2631_BC42_41C2_558E612E8701",
+          "label": "Tipe L7 Exterior",
+          "x": 588,
+          "y": 607.5,
+          "angle": 360
+        }
+      ]
+    },
+    {
+      "id": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+      "label": "Denah L7 Dasar",
+      "image": "media/map_15D84912_07ED_A6AB_4198_43C40053C701.png",
+      "width": 840,
+      "height": 600,
+      "pins": [
+        {
+          "sceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "label": "Living",
+          "x": 260.3,
+          "y": 274.05,
+          "angle": -37.43
+        },
+        {
+          "sceneId": "panorama_4D75EE40_41C6_C768_41CB_EAE93362731B",
+          "label": "Dining",
+          "x": 260.98,
+          "y": 180.14,
+          "angle": 47.54
+        },
+        {
+          "sceneId": "panorama_4D711322_41C6_5D2B_41B2_19EB3D767711",
+          "label": "Bathroom",
+          "x": 127.87,
+          "y": 182.16,
+          "angle": 44.87
+        },
+        {
+          "sceneId": "panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433",
+          "label": "Bedroom",
+          "x": 140.71,
+          "y": 115.27,
+          "angle": 219.34
+        },
+        {
+          "sceneId": "panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8",
+          "label": "Area Laundry",
+          "x": 257.6,
+          "y": 101.05,
+          "angle": 53.15
+        }
+      ]
+    },
+    {
+      "id": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+      "label": "Denah L6 Dasar",
+      "image": "media/map_13615674_07ED_AB68_4183_6A1F59C7DB84.png",
+      "width": 840,
+      "height": 600,
+      "pins": [
+        {
+          "sceneId": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98",
+          "label": "Living",
+          "x": 255.27,
+          "y": 277.06,
+          "angle": -19.8
+        },
+        {
+          "sceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+          "label": "Dining",
+          "x": 254.53,
+          "y": 204.73,
+          "angle": 31.01
+        },
+        {
+          "sceneId": "panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930",
+          "label": "Area Laundry",
+          "x": 253.18,
+          "y": 122.3,
+          "angle": 50.98
+        },
+        {
+          "sceneId": "panorama_4DAA3F25_41C5_C528_4194_6149041C0C51",
+          "label": "Bedroom",
+          "x": 188.99,
+          "y": 133.78,
+          "angle": 228.35
+        },
+        {
+          "sceneId": "panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C",
+          "label": "Bathroom",
+          "x": 155.17,
+          "y": 195.27,
+          "angle": 51.85
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164",
+      "title": "Emerald Hills Tipe L6",
+      "shortTitle": "Tipe L6 Exterior",
+      "group": "Exterior",
+      "thumbnail": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_hd_t.jpg",
+      "smallThumbnail": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "exterior",
+        "captureHeight": 3.1,
+        "viewerEyeHeight": 2.3,
+        "roomRadius": 10.5,
+        "ceilingHeight": 24,
+        "filletRatio": 0.25
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_2B87D89E_272A_F264_41B6_7F39604FD164_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_2B87F89E_272A_F264_41AD_87952B408246",
+          "yaw": 3.27,
+          "pitch": -25.19,
+          "targetSceneId": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_2B87889E_272A_F264_41BC_7A2C19B83A15",
+          "yaw": -89.16,
+          "pitch": -16.64,
+          "targetSceneId": "panorama_39F841FA_2631_BC42_41C2_558E612E8701",
+          "targetTitle": "Emerald Hills Tipe L7",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_0F7C1A2C_01C3_880E_412F_403B60C72680",
+        "x": 580.1,
+        "y": 474.95,
+        "angle": 0.43
+      }
+    },
+    {
+      "id": "panorama_39F841FA_2631_BC42_41C2_558E612E8701",
+      "title": "Emerald Hills Tipe L7",
+      "shortTitle": "Tipe L7 Exterior",
+      "group": "Exterior",
+      "thumbnail": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_hd_t.jpg",
+      "smallThumbnail": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "exterior",
+        "captureHeight": 3.1,
+        "viewerEyeHeight": 2.3,
+        "roomRadius": 10.5,
+        "ceilingHeight": 24,
+        "filletRatio": 0.25
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_39F841FA_2631_BC42_41C2_558E612E8701_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_39F811FA_2631_BC42_41B7_54F22CABF2AE",
+          "yaw": 2.03,
+          "pitch": -29.04,
+          "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_39F801FA_2631_BC42_41BA_624144F846EE",
+          "yaw": -89.96,
+          "pitch": -18.41,
+          "targetSceneId": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164",
+          "targetTitle": "Emerald Hills Tipe L6",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_0F7C1A2C_01C3_880E_412F_403B60C72680",
+        "x": 620,
+        "y": 639.5,
+        "angle": 360
+      }
+    },
+    {
+      "id": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98",
+      "title": "Lantai 1 - Living",
+      "shortTitle": "Living",
+      "group": "Tipe L6 - Lantai 1",
+      "thumbnail": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "living",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 4.2,
+        "ceilingHeight": 3.2,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D55428D_41C2_5FF8_41B9_A18C0EA5A1BB",
+          "yaw": 35.32,
+          "pitch": -37.96,
+          "targetSceneId": "panorama_2B87D89E_272A_F264_41B6_7F39604FD164",
+          "targetTitle": "Emerald Hills Tipe L6",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D55728D_41C2_5FF8_41CB_A2FD8BAAF8CB",
+          "yaw": 37.73,
+          "pitch": -21.17,
+          "targetSceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D55128D_41C2_5FF8_4194_E691FD065260",
+          "yaw": -10.64,
+          "pitch": -10.29,
+          "targetSceneId": "panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C",
+          "targetTitle": "Lantai 1 - Bathroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D55328D_41C2_5FF8_41B2_F7F858DBC5F2",
+          "yaw": -50.06,
+          "pitch": -6.59,
+          "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+        "x": 275.19,
+        "y": 297.32,
+        "angle": -19.8
+      }
+    },
+    {
+      "id": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+      "title": "Lantai 1 - Dining",
+      "shortTitle": "Dining",
+      "group": "Tipe L6 - Lantai 1",
+      "thumbnail": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "living",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 4.2,
+        "ceilingHeight": 3.2,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DB2A7D1_41C2_4568_41B7_B4AFCC5FB356",
+          "yaw": 88.45,
+          "pitch": -43.12,
+          "targetSceneId": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DB297D1_41C2_4568_41C0_87F4A8696E51",
+          "yaw": -36.87,
+          "pitch": -11.3,
+          "targetSceneId": "panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930",
+          "targetTitle": "Lantai 1 - Area Laundry",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DB287D1_41C2_4568_41BD_0FAA94F13799",
+          "yaw": -64.36,
+          "pitch": -31.1,
+          "targetSceneId": "panorama_4DAA3F25_41C5_C528_4194_6149041C0C51",
+          "targetTitle": "Lantai 1 - Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+        "x": 274.45,
+        "y": 224.99,
+        "angle": 31.01
+      }
+    },
+    {
+      "id": "panorama_4DAA3F25_41C5_C528_4194_6149041C0C51",
+      "title": "Lantai 1 - Bedroom",
+      "shortTitle": "Bedroom",
+      "group": "Tipe L6 - Lantai 1",
+      "thumbnail": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DAA3F25_41C5_C528_4194_6149041C0C51_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DAA2F25_41C5_C528_41CB_6CEF3B7534B2",
+          "yaw": -94.22,
+          "pitch": -36.56,
+          "targetSceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+        "x": 208.91,
+        "y": 154.04,
+        "angle": 228.35
+      }
+    },
+    {
+      "id": "panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930",
+      "title": "Lantai 1 - Area Laundry",
+      "shortTitle": "Area Laundry",
+      "group": "Tipe L6 - Lantai 1",
+      "thumbnail": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "corridor",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 2.35,
+        "ceilingHeight": 2.95,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DAFDCBB_41C5_CB19_41B4_44A8F80C7930_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DAFCCBB_41C5_CB19_41A6_1C05BD7E6C3E",
+          "yaw": -107.34,
+          "pitch": -43.59,
+          "targetSceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+        "x": 273.09,
+        "y": 142.55,
+        "angle": 50.98
+      }
+    },
+    {
+      "id": "panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C",
+      "title": "Lantai 1 - Bathroom",
+      "shortTitle": "Bathroom",
+      "group": "Tipe L6 - Lantai 1",
+      "thumbnail": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DA549D1_41C6_4D68_41B0_E45A6E91162C_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DA569D1_41C6_4D68_41B8_71942073607F",
+          "yaw": 61.42,
+          "pitch": -45,
+          "targetSceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_13615674_07ED_AB68_4183_6A1F59C7DB84",
+        "x": 175.09,
+        "y": 215.53,
+        "angle": 51.85
+      }
+    },
+    {
+      "id": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+      "title": "Lantai 2 - Ruang Tangga",
+      "shortTitle": "Ruang Tangga",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "corridor",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 2.35,
+        "ceilingHeight": 2.95,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DA31335_41C6_5D28_41C4_D2DFF2E35917",
+          "yaw": 49.55,
+          "pitch": -58.52,
+          "targetSceneId": "panorama_4D55828D_41C2_5FF8_41C1_F31EAD5D2D98",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DA30335_41C6_5D28_41C1_637465856B20",
+          "yaw": -39.96,
+          "pitch": -19.36,
+          "targetSceneId": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888",
+          "targetTitle": "Lantai 2 - Master Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DA3F336_41C6_5D28_41B1_EACFDD0CE574",
+          "yaw": -50.16,
+          "pitch": -24.19,
+          "targetSceneId": "panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17",
+          "targetTitle": "Lantai 2 - Bedroom 02",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DA3E336_41C6_5D28_41CB_1B0DEAB43DF1",
+          "yaw": -45.05,
+          "pitch": -16.08,
+          "targetSceneId": "panorama_4D095BA0_41C6_4D27_41C9_F75633653713",
+          "targetTitle": "Lantai 2 - Bathroom 01",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DA3C336_41C6_5D28_41C1_573B98CAD263",
+          "yaw": -49.28,
+          "pitch": -19.17,
+          "targetSceneId": "panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9",
+          "targetTitle": "Lantai 2 - Bedroom 03",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 524.98,
+        "y": 245.97,
+        "angle": 125.62
+      }
+    },
+    {
+      "id": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888",
+      "title": "Lantai 2 - Master Bedroom",
+      "shortTitle": "Master Bedroom",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DA97FF4_41C6_C528_41D0_2E8950D58C99",
+          "yaw": 76.41,
+          "pitch": -24.84,
+          "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4DAA9FF4_41C6_C528_4185_F4A81E0CA067",
+          "yaw": 80.16,
+          "pitch": -29.53,
+          "targetSceneId": "panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA",
+          "targetTitle": "Lantai 2 - Bathroom 02",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 597.93,
+        "y": 338.51,
+        "angle": -73.72
+      }
+    },
+    {
+      "id": "panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17",
+      "title": "Lantai 2 - Bedroom 02",
+      "shortTitle": "Bedroom 02",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D6D8515_41C6_5AE9_416C_075A8C526E17_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D6DB515_41C6_5AE9_41C0_50C7A97418BE",
+          "yaw": -95.32,
+          "pitch": -55.45,
+          "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 563.47,
+        "y": 177.7,
+        "angle": 247
+      }
+    },
+    {
+      "id": "panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9",
+      "title": "Lantai 2 - Bedroom 03",
+      "shortTitle": "Bedroom 03",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4DB20D16_41C6_4AEB_41B6_E32EEB05CA75",
+          "yaw": 168.75,
+          "pitch": -37.5,
+          "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 626.98,
+        "y": 177.02,
+        "angle": 59.71
+      }
+    },
+    {
+      "id": "panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA",
+      "title": "Lantai 2 - Bathroom 02",
+      "shortTitle": "Bathroom 02",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D4A5A77_41C7_CF29_41C3_6B78EEAAFCAA_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D4A6A77_41C7_CF29_41BF_6A1299601E56",
+          "yaw": -111.49,
+          "pitch": -53.44,
+          "targetSceneId": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888",
+          "targetTitle": "Lantai 2 - Master Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 657.39,
+        "y": 316.89,
+        "angle": 37.59
+      }
+    },
+    {
+      "id": "panorama_4D095BA0_41C6_4D27_41C9_F75633653713",
+      "title": "Lantai 2 - Bathroom 01",
+      "shortTitle": "Bathroom 01",
+      "group": "Tipe L6 - Lantai 2",
+      "thumbnail": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D095BA0_41C6_4D27_41C9_F75633653713_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D096BA0_41C6_4D27_41A0_DBE1EC966056",
+          "yaw": 162.66,
+          "pitch": -44.06,
+          "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_14D23E69_07EC_FB79_4197_4BF22FCC91D7",
+        "x": 656.71,
+        "y": 256.07,
+        "angle": 150.17
+      }
+    },
+    {
+      "id": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+      "title": "Lantai 1 - Living",
+      "shortTitle": "Living",
+      "group": "Tipe L7 - Lantai 1",
+      "thumbnail": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "living",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 4.2,
+        "ceilingHeight": 3.2,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D1BE386_41C6_BDE8_41A1_C59A8E22CB97",
+          "yaw": -13.25,
+          "pitch": -5.4,
+          "targetSceneId": "panorama_4D711322_41C6_5D2B_41B2_19EB3D767711",
+          "targetTitle": "Lantai 1 - Bathroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D1BF386_41C6_BDE8_41CC_C9F01A4B9F5A",
+          "yaw": -43.32,
+          "pitch": -4.56,
+          "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D1B0386_41C6_BDE8_41CC_7F9BFAA22D85",
+          "yaw": 43.2,
+          "pitch": -21.53,
+          "targetSceneId": "panorama_4D75EE40_41C6_C768_41CB_EAE93362731B",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D1B1386_41C6_BDE8_41B4_F828FF7FCE71",
+          "yaw": 40.9,
+          "pitch": -37.91,
+          "targetSceneId": "panorama_39F841FA_2631_BC42_41C2_558E612E8701",
+          "targetTitle": "Emerald Hills Tipe L7",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+        "x": 286.3,
+        "y": 300.05,
+        "angle": -37.43
+      }
+    },
+    {
+      "id": "panorama_4D75EE40_41C6_C768_41CB_EAE93362731B",
+      "title": "Lantai 1 - Dining",
+      "shortTitle": "Dining",
+      "group": "Tipe L7 - Lantai 1",
+      "thumbnail": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "living",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 4.2,
+        "ceilingHeight": 3.2,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D75EE40_41C6_C768_41CB_EAE93362731B_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D751E40_41C6_C768_4193_E5237F985138",
+          "yaw": -92.2,
+          "pitch": -27.28,
+          "targetSceneId": "panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433",
+          "targetTitle": "Lantai 1 - Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D750E40_41C6_C768_41C0_CAC98ED042FE",
+          "yaw": -61.12,
+          "pitch": -20.09,
+          "targetSceneId": "panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8",
+          "targetTitle": "Lantai 1 - Area Laundry",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D753E40_41C6_C768_41D0_0A639D714AB5",
+          "yaw": 84.16,
+          "pitch": -38.48,
+          "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+        "x": 286.98,
+        "y": 206.14,
+        "angle": 47.54
+      }
+    },
+    {
+      "id": "panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433",
+      "title": "Lantai 1 - Bedroom",
+      "shortTitle": "Bedroom",
+      "group": "Tipe L7 - Lantai 1",
+      "thumbnail": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D7C5C7A_41C6_CB18_41AB_6D31EC2C7433_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D7C4C7A_41C6_CB18_41CD_E71D2713FBDE",
+          "yaw": -89.53,
+          "pitch": -32.81,
+          "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+        "x": 166.71,
+        "y": 141.27,
+        "angle": 219.34
+      }
+    },
+    {
+      "id": "panorama_4D711322_41C6_5D2B_41B2_19EB3D767711",
+      "title": "Lantai 1 - Bathroom",
+      "shortTitle": "Bathroom",
+      "group": "Tipe L7 - Lantai 1",
+      "thumbnail": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D711322_41C6_5D2B_41B2_19EB3D767711_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D713322_41C6_5D2B_41A2_0DD473C496C6",
+          "yaw": 78.76,
+          "pitch": -45,
+          "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+        "x": 153.87,
+        "y": 208.16,
+        "angle": 44.87
+      }
+    },
+    {
+      "id": "panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8",
+      "title": "Lantai 1 - Area Laundry",
+      "shortTitle": "Area Laundry",
+      "group": "Tipe L7 - Lantai 1",
+      "thumbnail": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "corridor",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 2.35,
+        "ceilingHeight": 2.95,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D7F17FB_41C6_4518_4196_C7CD658DB4A8_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D7EE7FB_41C6_4518_41C2_3F41D5ABE6C3",
+          "yaw": -170.62,
+          "pitch": -47.81,
+          "targetSceneId": "panorama_4D75EE40_41C6_C768_41CB_EAE93362731B",
+          "targetTitle": "Lantai 1 - Dining",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15D84912_07ED_A6AB_4198_43C40053C701",
+        "x": 283.6,
+        "y": 127.05,
+        "angle": 53.15
+      }
+    },
+    {
+      "id": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+      "title": "Lantai 2 - Ruang Tangga",
+      "shortTitle": "Ruang Tangga",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "corridor",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 2.35,
+        "ceilingHeight": 2.95,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D10FD05_41C5_CAE9_41B9_62741844AF0D",
+          "yaw": 50.27,
+          "pitch": -61.83,
+          "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
+          "targetTitle": "Lantai 1 - Living",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D110D05_41C5_CAE9_41B5_41B98A8C419F",
+          "yaw": -36.54,
+          "pitch": -14.79,
+          "targetSceneId": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1",
+          "targetTitle": "Lantai 2 - Master Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D111D05_41C5_CAE9_41CA_3E7FEA8FBE6F",
+          "yaw": -48.79,
+          "pitch": -24.28,
+          "targetSceneId": "panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A",
+          "targetTitle": "Lantai 2 - Bedroom 02",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D112D05_41C5_CAE9_41CA_53C44EFADA78",
+          "yaw": -46.06,
+          "pitch": -17.17,
+          "targetSceneId": "panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6",
+          "targetTitle": "Lantai 2 - Bedroom 03",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D113D05_41C5_CAE9_41B7_3953239DACB9",
+          "yaw": -40.71,
+          "pitch": -12.38,
+          "targetSceneId": "panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81",
+          "targetTitle": "Lantai 2 - Bathroom 01",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 533,
+        "y": 246.5,
+        "angle": 123.21
+      }
+    },
+    {
+      "id": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1",
+      "title": "Lantai 2 - Master Bedroom",
+      "shortTitle": "Master Bedroom",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D1F1CB6_41C5_CB28_41C3_79A2ACD5DEEF",
+          "yaw": 81.09,
+          "pitch": -23.44,
+          "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        },
+        {
+          "id": "overlay_4D1F6CB6_41C5_CB28_41CD_1177D4B4A82D",
+          "yaw": -170.62,
+          "pitch": -74.06,
+          "targetSceneId": "panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6",
+          "targetTitle": "Lantai 2 - Bathroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 625,
+        "y": 328,
+        "angle": -38.77
+      }
+    },
+    {
+      "id": "panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A",
+      "title": "Lantai 2 - Bedroom 02",
+      "shortTitle": "Bedroom 02",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4CD51EE0_41C2_4727_41CA_139CA01EA71A_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4CD5FEE0_41C2_4727_41CB_2B4D3C961479",
+          "yaw": -83.91,
+          "pitch": -33.28,
+          "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 570.5,
+        "y": 176.5,
+        "angle": 221.91
+      }
+    },
+    {
+      "id": "panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6",
+      "title": "Lantai 2 - Bathroom",
+      "shortTitle": "Bathroom",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4CCB5844_41C2_CB6F_41CF_E55AA1A54FE6_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4CC8B844_41C2_CB6F_4191_C68504D7D7D2",
+          "yaw": -116.92,
+          "pitch": -60,
+          "targetSceneId": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1",
+          "targetTitle": "Lantai 2 - Master Bedroom",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 679.25,
+        "y": 355,
+        "angle": 68.89
+      }
+    },
+    {
+      "id": "panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6",
+      "title": "Lantai 2 - Bedroom 03",
+      "shortTitle": "Bedroom 03",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bedroom",
+        "captureHeight": 1.68,
+        "viewerEyeHeight": 1.5,
+        "roomRadius": 3.05,
+        "ceilingHeight": 3,
+        "filletRatio": 0.32
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4D38E9A8_41C2_4D27_419F_5573CC152FD6_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4D38F9A8_41C2_4D27_41D0_59DE5ADDB548",
+          "yaw": 92.81,
+          "pitch": -38.44,
+          "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 627.5,
+        "y": 197.5,
+        "angle": 157.53
+      }
+    },
+    {
+      "id": "panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81",
+      "title": "Lantai 2 - Bathroom 01",
+      "shortTitle": "Bathroom 01",
+      "group": "Tipe L7 - Lantai 2",
+      "thumbnail": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_hd_t.jpg",
+      "smallThumbnail": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_t.jpg",
+      "initialYaw": 0,
+      "initialPitch": 0,
+      "roomGeometry": {
+        "type": "bathroom",
+        "captureHeight": 1.66,
+        "viewerEyeHeight": 1.48,
+        "roomRadius": 1.7,
+        "ceilingHeight": 2.85,
+        "filletRatio": 0.3
+      },
+      "levels": [
+        {
+          "level": 0,
+          "size": 2560,
+          "grid": 5,
+          "urlTemplate": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_0/{face}/0/{row}_{column}.jpg"
+        },
+        {
+          "level": 1,
+          "size": 1536,
+          "grid": 3,
+          "urlTemplate": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_0/{face}/1/{row}_{column}.jpg"
+        },
+        {
+          "level": 2,
+          "size": 1024,
+          "grid": 2,
+          "urlTemplate": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_0/{face}/2/{row}_{column}.jpg"
+        },
+        {
+          "level": 3,
+          "size": 512,
+          "grid": 1,
+          "urlTemplate": "media/panorama_4CE19F82_41C2_45EB_41C7_F2E067457B81_0/{face}/3/{row}_{column}.jpg"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": "overlay_4CE17F82_41C2_45EB_41C0_5E6DCC81A57A",
+          "yaw": 166.41,
+          "pitch": -41.25,
+          "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
+          "targetTitle": "Lantai 2 - Ruang Tangga",
+          "targetYaw": 0,
+          "targetPitch": 0
+        }
+      ],
+      "mapPin": {
+        "mapId": "map_15DC176D_07ED_A978_4190_EF825E183BF5",
+        "x": 680,
+        "y": 251,
+        "angle": 119.29
+      }
+    }
+  ]
+}
