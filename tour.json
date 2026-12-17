@@ -1073,6 +1073,7 @@
       "smallThumbnail": "media/panorama_4DB23D16_41C6_4AEB_41C8_595CE1AD1DC9_t.jpg",
       "initialYaw": 0,
       "initialPitch": 0,
+      "initialFov": 84,
       "roomGeometry": {
         "type": "bedroom",
         "captureHeight": 1.68,
