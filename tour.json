@@ -821,7 +821,7 @@
       "waypoints": [
         {
           "id": "overlay_4DA569D1_41C6_4D68_41B8_71942073607F",
-          "yaw": 61.42,
+          "yaw": 31,
           "pitch": -45,
           "targetSceneId": "panorama_4DB2B7D1_41C2_4568_41CD_540A36B97AC1",
           "targetTitle": "Lantai 1 - Dining",
@@ -1172,8 +1172,8 @@
       "waypoints": [
         {
           "id": "overlay_4D4A6A77_41C7_CF29_41BF_6A1299601E56",
-          "yaw": -111.49,
-          "pitch": -53.44,
+          "yaw": -160,
+          "pitch": -45,
           "targetSceneId": "panorama_4DA95FF4_41C6_C528_41AA_1AC5655D9888",
           "targetTitle": "Lantai 2 - Master Bedroom",
           "targetYaw": 0,
@@ -1233,8 +1233,8 @@
       "waypoints": [
         {
           "id": "overlay_4D096BA0_41C6_4D27_41A0_DBE1EC966056",
-          "yaw": 162.66,
-          "pitch": -44.06,
+          "yaw": -169,
+          "pitch": -44,
           "targetSceneId": "panorama_4DA32335_41C6_5D28_41CF_3C4B9202FFA5",
           "targetTitle": "Lantai 2 - Ruang Tangga",
           "targetYaw": 0,
@@ -1522,7 +1522,7 @@
       "waypoints": [
         {
           "id": "overlay_4D713322_41C6_5D2B_41A2_0DD473C496C6",
-          "yaw": 78.76,
+          "yaw": 45,
           "pitch": -45,
           "targetSceneId": "panorama_4D1A7386_41C6_BDE8_41C4_2DEA57884D1F",
           "targetTitle": "Lantai 1 - Living",
@@ -1872,8 +1872,8 @@
       "waypoints": [
         {
           "id": "overlay_4CC8B844_41C2_CB6F_4191_C68504D7D7D2",
-          "yaw": -116.92,
-          "pitch": -60,
+          "yaw": 137,
+          "pitch": -42,
           "targetSceneId": "panorama_4D1F0CB6_41C5_CB28_41BB_A43744C2F7C1",
           "targetTitle": "Lantai 2 - Master Bedroom",
           "targetYaw": 0,
@@ -1994,8 +1994,8 @@
       "waypoints": [
         {
           "id": "overlay_4CE17F82_41C2_45EB_41C0_5E6DCC81A57A",
-          "yaw": 166.41,
-          "pitch": -41.25,
+          "yaw": -156.5,
+          "pitch": -42,
           "targetSceneId": "panorama_4D10DD05_41C5_CAE9_41C0_6529A35E00DF",
           "targetTitle": "Lantai 2 - Ruang Tangga",
           "targetYaw": 0,
