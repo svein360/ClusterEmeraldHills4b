@@ -1,5 +1,20 @@
 # Emerald Hills panorama updates
 
+## December 18, 2026
+
+Updated the 6 bathroom 360 panoramas (L6 and L7) with the supplied December 18 renders, regenerated all 4 cubemap tile levels (`level 0`–`3`) and thumbnails (`_hd_t.jpg`, `_t.jpg`), and aligned the exit waypoints in `tour.json` to match the updated doorway positions.
+
+The source ZIPs are `drive-download-20261218T042410Z-1-001.zip` (L6) and `drive-download-20261218T042504Z-1-001.zip` (L7).
+
+| Unit | Source image | Tour room |
+| --- | --- | --- |
+| L6 | EmeraldHills_L6_Lantai01_ViewBathroom.png | Lantai 1 - Bathroom |
+| L6 | EmeraldHills_L6_Lantai02_ViewMBR02.png | Lantai 2 - Bathroom 02 |
+| L6 | EmeraldHills_L6_Lantai02_ViewBathroom.png | Lantai 2 - Bathroom 01 |
+| L7 | EmeraldHills360_L7_Lantai01_ViewBathroom.png | Lantai 1 - Bathroom |
+| L7 | EmeraldHills360_L7_Lantai02_ViewMBR02.png | Lantai 2 - Bathroom |
+| L7 | EmeraldHills360_L7_Lantai02_ViewBathroom.png | Lantai 2 - Bathroom 01 |
+
 ## December 11, 2026
 
 The tour uses the supplied December 11 panoramas for the rooms below.
